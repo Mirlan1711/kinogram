@@ -78,6 +78,7 @@ define('DB_USER', 'root');
 define('DB_PASS', '');
 define('DB_NAME', 'kinogram_db');
 ?>
+```
 
 ### Шаг 7. Запуск веб-приложения
 Откройте браузер.
