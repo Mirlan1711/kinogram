@@ -1,0 +1,781 @@
+header {
+  height: 80px !important;
+  min-height: 80px !important;
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  min-width: 0 !important;
+  overflow-x: hidden;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+  max-width: 100%;
+}
+
+main,
+.page-content,
+.page-header,
+.hero-wrapper,
+.section,
+.search-block,
+.results-info,
+.collection-grid,
+.collection-detail,
+.create-section,
+.main-layout,
+.forum-page,
+.admin-page,
+.profile-page,
+.movie-page,
+.movie-container,
+.auth-card,
+.profile-card,
+.admin-content,
+.widget,
+.side-card,
+.forum-form-panel,
+.post-card,
+.review-card,
+.thread-row,
+.collection-card,
+.summary-card {
+  min-width: 0;
+}
+
+.movie-title,
+.movie-info,
+.review-body,
+.review-text,
+.thread-link,
+.post-content,
+.card-title,
+.card-text,
+.summary-card,
+.admin-content,
+td,
+th {
+  overflow-wrap: anywhere;
+}
+
+.header-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-search input {
+  width: 170px;
+  height: 36px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #0a0a0a;
+  color: #fff;
+  padding: 0 12px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+.header-search input:focus {
+  border-color: #e60000;
+}
+
+.header-search button {
+  width: 42px;
+  height: 42px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.header-search button img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.footer-links a:hover {
+  color: #e60000;
+}
+
+@media (max-width: 1320px) {
+  header {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
+  nav {
+    gap: 24px !important;
+    margin-left: 34px !important;
+  }
+
+  nav a {
+    font-size: 17px !important;
+  }
+
+  .header-search input {
+    width: 150px;
+  }
+
+  .hero-image img {
+    width: min(52vw, 680px) !important;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 1180px) {
+  html,
+  body {
+    min-width: 0 !important;
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  header {
+    height: auto !important;
+    min-height: 80px !important;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 14px 24px !important;
+  }
+
+  .header-logo-text {
+    font-size: 28px !important;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    margin-left: 0 !important;
+    flex: 0 0 100%;
+    justify-content: center;
+    gap: 22px !important;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    font-size: 17px !important;
+  }
+
+  .header-icons {
+    gap: 12px !important;
+  }
+
+  .hero,
+  .main-layout,
+  .detail-layout,
+  .forum-layout,
+  .thread-layout,
+  .admin-layout,
+  #newCollection .create-form-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .hero {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    min-height: auto !important;
+    padding: 34px !important;
+  }
+
+  .hero-text,
+  .hero-desc {
+    max-width: none !important;
+  }
+
+  .hero-title {
+    font-size: 42px !important;
+  }
+
+  .hero-image,
+  .hero-image img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 420px;
+    object-fit: cover;
+  }
+
+  .page-header,
+  .hero-wrapper,
+  .section,
+  .collection-grid,
+  .collection-detail,
+  .create-section,
+  #newCollection.create-section,
+  .main-layout,
+  .forum-page,
+  .results-info,
+  .admin-page {
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+  }
+
+  .search-block {
+    margin-left: 40px !important;
+    margin-right: 40px !important;
+  }
+
+  .movie-grid,
+  .collection-grid,
+  .list-summary-grid,
+  .collection-grid,
+  .movie-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .filters-row,
+  .create-form-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .collection-grid {
+    gap: 22px !important;
+  }
+
+  .card-image {
+    min-height: 300px !important;
+  }
+
+  .forum-title {
+    display: flex !important;
+  }
+
+  .thread-row {
+    grid-template-columns: minmax(0, 1fr) 180px !important;
+  }
+
+  .movie-page {
+    padding-left: 28px !important;
+    padding-right: 28px !important;
+  }
+
+  footer {
+    min-height: 0 !important;
+    padding: 22px 24px !important;
+  }
+
+  .footer-links {
+    gap: 24px !important;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .footer-links span:first-child {
+    position: static !important;
+    transform: none !important;
+  }
+
+  .sidebar,
+  .forum-sidebar,
+  .thread-sidebar,
+  .admin-sidebar {
+    position: static !important;
+  }
+
+  .profile-card {
+    width: 100% !important;
+    padding: 48px 42px !important;
+  }
+
+  .auth-card {
+    width: calc(100% - 80px) !important;
+    max-width: 760px !important;
+  }
+
+  .admin-layout {
+    display: grid !important;
+  }
+
+  .admin-sidebar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .admin-sidebar h2 {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    gap: 24px !important;
+  }
+
+  .hero-image img {
+    width: 100% !important;
+    max-height: 360px;
+  }
+
+  .movie-grid,
+  .collection-grid,
+  .list-summary-grid,
+  .movie-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .review-top,
+  .thread-meta,
+  .card-meta,
+  .meta-row {
+    flex-wrap: wrap;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .profile-page {
+    padding-top: 42px !important;
+    padding-bottom: 56px !important;
+  }
+
+  .profile-stats {
+    gap: 44px !important;
+    flex-wrap: wrap;
+  }
+
+  .admin-sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 760px) {
+  header {
+    align-items: center;
+    padding: 12px 14px !important;
+  }
+
+  .header-logo img {
+    width: 44px !important;
+    height: 42px !important;
+  }
+
+  .header-logo-text {
+    font-size: 24px !important;
+  }
+
+  .header-icons {
+    width: 100%;
+    order: 2;
+    justify-content: space-between;
+    margin-left: 0 !important;
+    min-width: 0;
+  }
+
+  .header-icons > span,
+  .header-icons > a:not(:last-child) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .header-search {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .header-search input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .header-icons img {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  nav {
+    justify-content: flex-start;
+    gap: 10px !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+
+  nav a {
+    flex: 0 0 auto;
+    font-size: 14px !important;
+  }
+
+  .page-header,
+  .hero-wrapper,
+  .section,
+  .collection-grid,
+  .collection-detail,
+  .create-section,
+  #newCollection.create-section,
+  .main-layout,
+  .results-info,
+  .forum-page,
+  .admin-page,
+  .profile-page {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .page-header,
+  .hero-wrapper,
+  .forum-title,
+  .admin-title {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+  }
+
+  .page-title,
+  .hero-title,
+  .forum-title h1,
+  .admin-title h1,
+  .section-title {
+    font-size: 30px !important;
+    line-height: 1.18 !important;
+  }
+
+  .page-title-line,
+  .hero-label,
+  .title-line,
+  .section-line {
+    height: 48px !important;
+  }
+
+  .hero {
+    border-radius: 18px !important;
+    padding: 24px !important;
+  }
+
+  .hero-title {
+    font-size: 32px !important;
+  }
+
+  .hero-desc,
+  .create-subtitle {
+    font-size: 16px !important;
+  }
+
+  .search-block {
+    margin: 0 16px 28px !important;
+    padding: 18px !important;
+  }
+
+  .search-row,
+  .filters-row,
+  .create-form-grid,
+  .search-form,
+  #newCollection .create-form-grid {
+    grid-template-columns: 1fr !important;
+    flex-direction: column !important;
+  }
+
+  .search-btn,
+  .hero-button,
+  .new-topic,
+  .submit-btn {
+    width: 100% !important;
+  }
+
+  .movie-grid,
+  .collection-grid,
+  .list-summary-grid,
+  .movie-strip,
+  .reviews-list,
+  .form-grid,
+  .admin-sidebar {
+    grid-template-columns: 1fr !important;
+  }
+
+  .collection-grid {
+    padding-bottom: 42px !important;
+  }
+
+  .collection-card {
+    min-height: 0 !important;
+    border-radius: 16px !important;
+  }
+
+  .card-image {
+    min-height: 220px !important;
+  }
+
+  .card-body,
+  .card-meta {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+
+  .card-meta {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 8px;
+  }
+
+  .movie-container {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    max-width: none !important;
+    margin-top: 0 !important;
+  }
+
+  .movie-poster,
+  .movie-poster img {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  .movie-info h1 {
+    font-size: 28px !important;
+  }
+
+  .movie-page {
+    padding: 18px 16px 36px !important;
+  }
+
+  body:has(.movie-page) {
+    padding-bottom: 0 !important;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .review-card,
+  .thread-row {
+    display: block !important;
+  }
+
+  .review-card img,
+  .review-poster {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 360px;
+    object-fit: cover;
+    margin-bottom: 14px;
+  }
+
+  .review-poster-link {
+    width: 100% !important;
+  }
+
+  .review-top {
+    display: grid !important;
+    gap: 12px !important;
+  }
+
+  .verdict {
+    width: fit-content;
+  }
+
+  .thread-stats {
+    margin-top: 16px;
+  }
+
+  .profile-card {
+    border-radius: 18px !important;
+    padding: 34px 20px !important;
+  }
+
+  .profile-avatar {
+    width: 96px !important;
+    height: 96px !important;
+    font-size: 52px !important;
+  }
+
+  .profile-stats {
+    gap: 28px !important;
+  }
+
+  .profile-line {
+    width: 100% !important;
+  }
+
+  .profile-tabs a {
+    font-size: 14px !important;
+  }
+
+  .section-heading h2 {
+    font-size: 28px !important;
+  }
+
+  .create-card,
+  .create-login-card,
+  #newCollection .create-card,
+  #newCollection .create-login-card {
+    padding: 24px 18px !important;
+    border-radius: 16px !important;
+  }
+
+  .create-title {
+    font-size: 28px !important;
+  }
+
+  .create-textarea,
+  textarea.field-input,
+  .field-textarea {
+    min-height: 180px !important;
+  }
+
+  #newCollection .create-header {
+    grid-template-columns: 5px minmax(0, 1fr) !important;
+    gap: 14px !important;
+  }
+
+  #newCollection .create-title {
+    font-size: 26px !important;
+  }
+
+  #newCollection .field-label-row {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+  }
+
+  .admin-content {
+    padding: 14px !important;
+  }
+
+  .admin-title {
+    display: flex !important;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table {
+    min-width: 780px;
+  }
+
+  footer {
+    height: auto !important;
+    min-height: 0 !important;
+    display: grid !important;
+    gap: 10px;
+    padding: 18px 16px !important;
+    position: static !important;
+  }
+
+  .footer-copy,
+  .footer-links span,
+  .footer-links a {
+    font-size: 12px !important;
+  }
+
+  .footer-links {
+    display: grid !important;
+    gap: 6px !important;
+    justify-content: start;
+  }
+
+  .footer-links span:first-child {
+    position: static !important;
+    transform: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-logo-text {
+    font-size: 20px !important;
+  }
+
+  .page-title,
+  .hero-title,
+  .forum-title h1,
+  .admin-title h1,
+  .section-title {
+    font-size: 25px !important;
+  }
+
+  .movie-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .header-search button {
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+  }
+
+  .header-search button img {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .header-icons img {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .profile-stats {
+    display: grid !important;
+    grid-template-columns: 1fr;
+  }
+
+  .profile-tabs {
+    grid-template-columns: 1fr !important;
+  }
+
+  .summary-card,
+  .review-card,
+  .post-card,
+  .thread-row,
+  .widget,
+  .side-card,
+  .forum-form-panel,
+  .admin-content,
+  .create-panel,
+  .empty-panel {
+    padding: 16px !important;
+  }
+
+  .auth-card {
+    width: 100% !important;
+    padding: 28px 18px 34px !important;
+    border-radius: 18px !important;
+  }
+
+  .tab-btn,
+  .submit-btn {
+    font-size: 18px !important;
+  }
+
+  .pagination {
+    gap: 6px !important;
+    overflow-x: auto;
+    justify-content: flex-start !important;
+    padding-left: 2px !important;
+    padding-right: 2px !important;
+  }
+
+  .page-btn {
+    width: 38px !important;
+    height: 38px !important;
+    flex: 0 0 38px;
+  }
+}
