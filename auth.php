@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/includes/db.php';
+require_once __DIR__ . '/includes/recaptcha.php';
 $message = '';
 $activeTab = $_GET['tab'] ?? 'login';
 
@@ -9,10 +10,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($action === 'login') {
         $email = trim($_POST['loginEmail'] ?? '');
         $password = $_POST['loginPassword'] ?? '';
+        $recaptcha = $_POST['g-recaptcha-response'] ?? '';
         $activeTab = 'login';
 
         if ($email === '' || $password === '') {
             $message = 'Заполните все поля для входа.';
+        } elseif (!verifyRecaptcha($recaptcha, $RECAPTCHA_SECRET_KEY)) {
+            $message = 'Подтвердите, что вы не робот.';
         } else {
             $stmt = $pdo->prepare('SELECT user_id, login, email, password_hash, role_id FROM users WHERE email = :email LIMIT 1');
             $stmt->execute(['email' => $email]);
@@ -83,6 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/auth.css" />
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 </head>
 <body>
   <?php include __DIR__ . '/includes/header.php'; ?>
@@ -112,6 +117,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <div class="remember-row">
               <input class="remember-checkbox" type="checkbox" id="rememberMe" name="rememberMe" />
               <label class="remember-label" for="rememberMe">Запомнить на этом устройстве</label>
+            </div>
+            <div class="captcha-row">
+              <div class="g-recaptcha" data-sitekey="<?= htmlspecialchars($RECAPTCHA_SITE_KEY) ?>"></div>
             </div>
             <button class="submit-btn" type="submit">ВОЙТИ</button>
             <a class="forgot-link" href="#">Забыли пароль?</a>

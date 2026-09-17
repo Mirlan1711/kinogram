@@ -211,6 +211,12 @@
       user-select: none;
     }
 
+    .captcha-row {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+
     /* submit btn */
     .submit-btn {
       width: 100%;
